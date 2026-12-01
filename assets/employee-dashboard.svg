@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Employee Analytics Dashboard preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#0c1426"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg)"/>
+  <rect x="24" y="20" width="752" height="440" rx="14" fill="#0b1120" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="48" cy="42" r="5" fill="#334155"/>
+  <circle cx="66" cy="42" r="5" fill="#334155"/>
+  <circle cx="84" cy="42" r="5" fill="#60a5fa"/>
+  <text x="108" y="47" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">HR &amp; Workforce Analytics — Power BI Dashboard</text>
+  <rect x="650" y="31" width="106" height="22" rx="11" fill="#3b82f6" fill-opacity="0.16" stroke="#60a5fa" stroke-opacity="0.4"/>
+  <text x="703" y="46" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">Q4 REPORT</text>
+
+  <!-- KPI Row -->
+  <rect x="44" y="72" width="166" height="82" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="60" y="96" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">TOTAL HEADCOUNT</text>
+  <text x="60" y="128" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">1,248</text>
+  <text x="148" y="128" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">+4.2%</text>
+
+  <rect x="226" y="72" width="166" height="82" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="242" y="96" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">RETENTION RATE</text>
+  <text x="242" y="128" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">91.4%</text>
+  <text x="330" y="128" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">+1.8%</text>
+
+  <rect x="408" y="72" width="166" height="82" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="424" y="96" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">ATTRITION RATE</text>
+  <text x="424" y="128" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">8.6%</text>
+  <text x="506" y="128" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">-2.1%</text>
+
+  <rect x="590" y="72" width="166" height="82" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="606" y="96" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">AVG TENURE (YRS)</text>
+  <text x="606" y="128" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="26" font-weight="700">4.3</text>
+  <text x="668" y="128" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">Steady</text>
+
+  <!-- Left Chart -->
+  <rect x="44" y="172" width="440" height="264" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="64" y="200" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Headcount &amp; Retention by Department</text>
+  <line x1="64" y1="240" x2="464" y2="240" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="64" y1="290" x2="464" y2="290" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="64" y1="340" x2="464" y2="340" stroke="#1e293b" stroke-dasharray="4 4"/>
+  <line x1="64" y1="390" x2="464" y2="390" stroke="#334155"/>
+  <rect x="82" y="242" width="38" height="148" rx="6" fill="url(#accentGrad)"/>
+  <rect x="148" y="270" width="38" height="120" rx="6" fill="url(#accentGrad)" fill-opacity="0.85"/>
+  <rect x="214" y="228" width="38" height="162" rx="6" fill="url(#accentGrad)"/>
+  <rect x="280" y="294" width="38" height="96" rx="6" fill="url(#accentGrad)" fill-opacity="0.75"/>
+  <rect x="346" y="262" width="38" height="128" rx="6" fill="url(#accentGrad)" fill-opacity="0.9"/>
+  <rect x="412" y="314" width="38" height="76" rx="6" fill="url(#accentGrad)" fill-opacity="0.68"/>
+  <text x="101" y="412" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">Eng</text>
+  <text x="167" y="412" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">Sales</text>
+  <text x="233" y="412" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">Ops</text>
+  <text x="299" y="412" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">Fin</text>
+  <text x="365" y="412" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">Prod</text>
+  <text x="431" y="412" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">HR</text>
+
+  <!-- Right Chart -->
+  <rect x="502" y="172" width="254" height="264" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="522" y="200" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600">Attrition Drivers</text>
+  <circle cx="629" cy="292" r="56" fill="none" stroke="#1e293b" stroke-width="18"/>
+  <circle cx="629" cy="292" r="56" fill="none" stroke="#3b82f6" stroke-width="18" stroke-dasharray="210 352" stroke-dashoffset="0" transform="rotate(-90 629 292)"/>
+  <circle cx="629" cy="292" r="56" fill="none" stroke="#93c5fd" stroke-width="18" stroke-dasharray="85 352" stroke-dashoffset="-210" transform="rotate(-90 629 292)"/>
+  <text x="629" y="290" text-anchor="middle" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="18" font-weight="700">91%</text>
+  <text x="629" y="307" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="10">Retained</text>
+
+  <circle cx="534" cy="390" r="5" fill="#3b82f6"/>
+  <text x="546" y="394" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">Career Growth (42%)</text>
+  <circle cx="534" cy="412" r="5" fill="#93c5fd"/>
+  <text x="546" y="416" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="11">Compensation (31%)</text>
+</svg>

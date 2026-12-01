@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="SQL Data Analysis Projects preview">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg4)"/>
+  <rect x="24" y="20" width="752" height="440" rx="14" fill="#0a101d" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="48" cy="42" r="5" fill="#334155"/>
+  <circle cx="66" cy="42" r="5" fill="#334155"/>
+  <circle cx="84" cy="42" r="5" fill="#60a5fa"/>
+  <text x="108" y="47" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">revenue_cohort_analysis.sql — MySQL Workbench</text>
+
+  <rect x="44" y="72" width="712" height="176" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="64" y="102" fill="#60a5fa" font-family="Consolas, monospace" font-size="13" font-weight="700">SELECT</text>
+  <text x="122" y="102" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">c.region, p.category, COUNT(o.order_id) AS orders,</text>
+  <text x="122" y="126" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">ROUND(SUM(o.total_amount), 2) AS total_revenue,</text>
+  <text x="122" y="150" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">DENSE_RANK() OVER (PARTITION BY c.region ORDER BY SUM(o.total_amount) DESC) AS rnk</text>
+  <text x="64" y="174" fill="#60a5fa" font-family="Consolas, monospace" font-size="13" font-weight="700">FROM</text>
+  <text x="122" y="174" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">orders o JOIN customers c ON o.customer_id = c.id JOIN products p ON o.product_id = p.id</text>
+  <text x="64" y="198" fill="#60a5fa" font-family="Consolas, monospace" font-size="13" font-weight="700">GROUP BY</text>
+  <text x="142" y="198" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">c.region, p.category</text>
+  <text x="64" y="222" fill="#60a5fa" font-family="Consolas, monospace" font-size="13" font-weight="700">HAVING</text>
+  <text x="122" y="222" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">SUM(o.total_amount) &gt; 25000 ORDER BY total_revenue DESC;</text>
+
+  <rect x="44" y="266" width="712" height="170" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <rect x="44" y="266" width="712" height="36" rx="10" fill="#3b82f6" fill-opacity="0.14"/>
+  <text x="68" y="289" fill="#93c5fd" font-family="Consolas, monospace" font-size="12" font-weight="700">REGION</text>
+  <text x="200" y="289" fill="#93c5fd" font-family="Consolas, monospace" font-size="12" font-weight="700">CATEGORY</text>
+  <text x="380" y="289" fill="#93c5fd" font-family="Consolas, monospace" font-size="12" font-weight="700">ORDERS</text>
+  <text x="510" y="289" fill="#93c5fd" font-family="Consolas, monospace" font-size="12" font-weight="700">TOTAL_REVENUE</text>
+  <text x="670" y="289" fill="#93c5fd" font-family="Consolas, monospace" font-size="12" font-weight="700">RANK</text>
+
+  <text x="68" y="328" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12">South</text>
+  <text x="200" y="328" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">Specialty Coffee</text>
+  <text x="380" y="328" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">3,420</text>
+  <text x="510" y="328" fill="#93c5fd" font-family="Consolas, monospace" font-size="12">$148,920.00</text>
+  <text x="670" y="328" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12">#1</text>
+  <line x1="64" y1="342" x2="736" y2="342" stroke="#1e293b"/>
+
+  <text x="68" y="366" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12">West</text>
+  <text x="200" y="366" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">Retail Electronics</text>
+  <text x="380" y="366" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">2,190</text>
+  <text x="510" y="366" fill="#93c5fd" font-family="Consolas, monospace" font-size="12">$119,450.50</text>
+  <text x="670" y="366" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12">#1</text>
+  <line x1="64" y1="380" x2="736" y2="380" stroke="#1e293b"/>
+
+  <text x="68" y="404" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12">North</text>
+  <text x="200" y="404" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">Office Supplies</text>
+  <text x="380" y="404" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">1,845</text>
+  <text x="510" y="404" fill="#93c5fd" font-family="Consolas, monospace" font-size="12">$86,310.00</text>
+  <text x="670" y="404" fill="#e2e8f0" font-family="Consolas, monospace" font-size="12">#2</text>
+</svg>

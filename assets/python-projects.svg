@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Python Data and Application Projects preview">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#0b1324"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg3)"/>
+  <rect x="24" y="20" width="752" height="440" rx="14" fill="#0a101d" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="48" cy="42" r="5" fill="#334155"/>
+  <circle cx="66" cy="42" r="5" fill="#334155"/>
+  <circle cx="84" cy="42" r="5" fill="#60a5fa"/>
+  <text x="108" y="47" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">pipeline.py — Python · Pandas · NumPy</text>
+
+  <rect x="44" y="72" width="440" height="364" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="64" y="102" fill="#93c5fd" font-family="Consolas, monospace" font-size="13">import pandas as pd</text>
+  <text x="64" y="126" fill="#93c5fd" font-family="Consolas, monospace" font-size="13">import numpy as np</text>
+  <text x="64" y="162" fill="#64748b" font-family="Consolas, monospace" font-size="13"># Clean &amp; transform raw records</text>
+  <text x="64" y="186" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">df = pd.read_csv(<tspan fill="#60a5fa">"retail_sales.csv"</tspan>)</text>
+  <text x="64" y="210" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">df = df.drop_duplicates().dropna()</text>
+  <text x="64" y="234" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">df[<tspan fill="#60a5fa">"margin"</tspan>] = np.round(</text>
+  <text x="84" y="258" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">(df[<tspan fill="#60a5fa">"profit"</tspan>] / df[<tspan fill="#60a5fa">"sales"</tspan>]) * 100, 2</text>
+  <text x="64" y="282" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">)</text>
+  <text x="64" y="318" fill="#64748b" font-family="Consolas, monospace" font-size="13"># Student Management &amp; KPI summary</text>
+  <text x="64" y="342" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">summary = df.groupby(<tspan fill="#60a5fa">"region"</tspan>).agg({</text>
+  <text x="84" y="366" fill="#60a5fa" font-family="Consolas, monospace" font-size="13">"sales"<tspan fill="#e2e8f0">: </tspan>"sum"<tspan fill="#e2e8f0">, </tspan>"margin"<tspan fill="#e2e8f0">: </tspan>"mean"</text>
+  <text x="64" y="390" fill="#e2e8f0" font-family="Consolas, monospace" font-size="13">})</text>
+  <text x="64" y="416" fill="#60a5fa" font-family="Consolas, monospace" font-size="13">print(summary.sort_values("sales"))</text>
+
+  <rect x="502" y="72" width="254" height="174" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="522" y="100" fill="#60a5fa" font-family="Consolas, monospace" font-size="12" font-weight="700">TERMINAL OUTPUT</text>
+  <text x="522" y="128" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">&gt; Rows cleaned: 24,580</text>
+  <text x="522" y="152" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">&gt; Nulls resolved: 100%</text>
+  <text x="522" y="176" fill="#cbd5e1" font-family="Consolas, monospace" font-size="12">&gt; Student records: CRUD OK</text>
+  <text x="522" y="200" fill="#60a5fa" font-family="Consolas, monospace" font-size="12">&gt; Exported: clean_kpi.csv</text>
+  <text x="522" y="224" fill="#94a3b8" font-family="Consolas, monospace" font-size="12">Status: 0 errors (0.42s)</text>
+
+  <rect x="502" y="264" width="254" height="172" rx="10" fill="#0f172a" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="522" y="294" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Python Modules Built</text>
+  <rect x="522" y="312" width="214" height="32" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.28"/>
+  <text x="536" y="333" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="12">Student Management System</text>
+  <rect x="522" y="354" width="214" height="32" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.28"/>
+  <text x="536" y="375" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="12">Pandas ETL &amp; Data Validator</text>
+  <rect x="522" y="396" width="214" height="28" rx="6" fill="#3b82f6" fill-opacity="0.12" stroke="#60a5fa" stroke-opacity="0.28"/>
+  <text x="536" y="415" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="12">NumPy Statistical Summaries</text>
+</svg>

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101723">
+  <meta name="description" content="Arya P V — early-career Data Analyst and Python Developer building thoughtful, useful data projects.">
+  <meta name="author" content="Arya P V">
+  <meta property="og:title" content="Arya P V | Data Analyst &amp; Python Developer">
+  <meta property="og:description" content="A friendly, colorful 3D data lab exploring analysis, Python, and curious experiments.">
+  <meta property="og:type" content="website">
+  <title>Arya P V — Friendly 3D Data Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=dark-1">
+</head>
+<body>
+  <!-- EDIT: Update your identity and replace all sample project, metric, resume, and profile details before publishing. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="loader" id="loader" role="status" aria-label="Loading portfolio">
+    <div class="loader-card">
+      <span class="loader-label">warming up the data lab</span>
+      <div class="loader-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <span class="loader-value" id="loader-value">0%</span>
+    </div>
+  </div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="shell nav-shell">
+      <a class="brand" href="#home" aria-label="Arya P V home"><span class="brand-mark">a.</span><span>arya<span class="brand-period">p</span>v</span></a>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme"><i data-lucide="sun" aria-hidden="true"></i></button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><i data-lucide="menu" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-anchor" id="home" aria-labelledby="hero-title">
+      <div class="hero-blob blob-blue" aria-hidden="true"></div><div class="hero-blob blob-peach" aria-hidden="true"></div>
+      <span class="doodle doodle-star" aria-hidden="true">✳</span><span class="doodle doodle-plus" aria-hidden="true">+</span>
+      <div class="hero-layout shell">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="status-pip"></span> FRIENDLY DATA LAB <span class="kicker-index">/ 01</span></div>
+          <p class="hello-line">Hi, I’m</p>
+          <h1 id="hero-title"><span class="marker-highlight">Arya P V</span><span class="hero-period">.</span></h1>
+          <p class="hero-role"><span id="typed-role">Data Analyst</span><span class="type-caret" aria-hidden="true"></span></p>
+          <p class="hero-intro">I’m an early-career analyst and Python developer learning to turn messy data into useful questions, honest insights, and small tools people can explore.</p>
+          <div class="hero-buttons">
+            <a class="button button-primary magnetic" href="#projects">View Projects <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+            <!-- EDIT: Add your resume PDF to the portfolio folder and update this relative filename. -->
+            <a class="button button-secondary magnetic" href="Arya_P_V_Resume.pdf" download>Download Resume <i data-lucide="download" aria-hidden="true"></i></a>
+          </div>
+          <div class="hero-meta"><span><i data-lucide="map-pin" aria-hidden="true"></i> Thiruvananthapuram, India</span><span><i data-lucide="sparkles" aria-hidden="true"></i> Open to full-time roles &amp; internships</span></div>
+          <span class="sticker sticker-open">OPEN TO WORK <b>✳</b></span><span class="sticker sticker-fresher">FRESHER!</span>
+        </div>
+        <div class="hero-visual">
+          <div class="scene-orbit orbit-one" aria-hidden="true"></div><div class="scene-orbit orbit-two" aria-hidden="true"></div>
+          <div class="hero-scene-wrap" id="hero-scene-wrap">
+            <canvas id="hero-model" aria-label="Interactive pastel 3D laptop and floating data objects. Click the laptop for a playful animation." role="img"></canvas>
+            <div class="model-fallback" id="model-fallback" aria-hidden="true">
+              <svg viewBox="0 0 560 440" role="presentation">
+                <ellipse cx="288" cy="374" rx="190" ry="28" fill="#dbeafe"/>
+                <rect x="161" y="107" width="247" height="191" rx="18" fill="#9bbaff" stroke="#4f8cff" stroke-width="5"/>
+                <rect x="178" y="124" width="213" height="157" rx="11" fill="#fff" />
+                <path d="M142 302h285l48 48c4 5 0 12-7 12H105c-7 0-11-7-7-12z" fill="#e2e8f0" stroke="#8ca8d8" stroke-width="4"/>
+                <rect x="235" y="315" width="100" height="8" rx="4" fill="#a78bfa"/>
+                <rect x="202" y="222" width="25" height="45" rx="5" fill="#4f8cff"/><rect x="239" y="197" width="25" height="70" rx="5" fill="#3ddbb0"/><rect x="276" y="176" width="25" height="91" rx="5" fill="#ffd166"/><rect x="313" y="205" width="25" height="62" rx="5" fill="#ff8a7a"/>
+                <circle cx="447" cy="149" r="32" fill="#ffd166" stroke="#fff" stroke-width="10"/><circle cx="447" cy="149" r="13" fill="#fff"/>
+                <circle cx="119" cy="166" r="23" fill="#ff8a7a"/><path d="M107 154l24 24m0-24l-24 24" stroke="white" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="421" cy="268" r="13" fill="#a78bfa"/><rect x="119" y="270" width="21" height="21" rx="5" fill="#3ddbb0"/>
+              </svg>
+              <span>Interactive 3D is off on this device. Here’s the data lab, simplified.</span>
+            </div>
+            <span class="scene-hint" id="scene-hint"><i data-lucide="mouse-pointer-2" aria-hidden="true"></i> drag your cursor · click laptop</span>
+          </div>
+          <div class="floating-note note-top"><i data-lucide="chart-no-axes-column-increasing"></i><span>curiosity<br><b>→ clarity</b></span></div>
+          <div class="floating-note note-bottom"><span class="note-smile">☺</span><span>small data<br>big questions</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom shell"><span>SCROLL TO EXPLORE</span><span class="hero-bottom-line"></span><span>MADE WITH CURIOSITY</span></div>
+      <svg class="wave-divider wave-blue" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48c180 48 282-46 462-18s268 56 458 20 323-39 520 8v32H0z"/></svg>
+    </section>
+
+    <section class="section section-space about-section" id="about" aria-labelledby="about-title">
+      <span class="blob blob-mint" aria-hidden="true"></span><div class="shell">
+        <header class="section-heading reveal"><p class="section-label"><span>01</span> / THE HUMAN BEHIND THE DATA</p><h2 id="about-title">A little context<br><span class="underline-squiggle">before the data.</span></h2></header>
+        <div class="notebook-card reveal" id="notebook">
+          <div class="notebook-top"><span class="notebook-dots"><i></i><i></i><i></i></span><span>about_arya.ipynb</span><span class="notebook-state"><i data-lucide="circle-check"></i> Python 3 · Trusted</span></div>
+          <div class="notebook-cell code-cell"><span class="cell-prompt">In&nbsp;[1]:</span><div class="cell-code"><code><span class="code-key">profile</span> = {<br>
+&nbsp;&nbsp;<span class="code-string">"name"</span>: <span class="code-value">"Arya P V"</span>,<br>
+&nbsp;&nbsp;<span class="code-string">"role"</span>: <span class="code-value">"Data Analyst &amp; Python Developer"</span>,<br>
+&nbsp;&nbsp;<span class="code-string">"location"</span>: <span class="code-value">"Thiruvananthapuram, India"</span>,<br>
+&nbsp;&nbsp;<span class="code-string">"status"</span>: <span class="code-value">"Open to full-time roles and internships"</span><br>
+}</code></div><button class="run-cell" id="run-cell" type="button"><i data-lucide="play"></i> Run</button></div>
+          <div class="notebook-cell output-cell"><span class="cell-prompt">Out&nbsp;[1]:</span><div class="cell-output-copy" id="notebook-output"><p class="output-lead">I’m Arya, a B.Com. graduate building practical skills in Python, SQL, and data storytelling.</p><p>My commerce background shapes the questions I ask; project-based learning is helping me build the technical tools to investigate them. I enjoy organizing data, testing ideas, and making results easy to understand.</p><p class="output-status"><span class="status-pip"></span> Ready to learn, contribute, and keep iterating.</p></div></div>
+          <div class="notebook-foot"><span>3 cells · Last run just now</span><span>Data, with context <i data-lucide="heart"></i></span></div>
+        </div>
+        <div class="about-aside"><span class="about-icon"><i data-lucide="coffee"></i></span><p>My favorite part of analysis? Finding a pattern that makes someone say, <b>“Oh, that makes sense.”</b></p><span class="aside-sparkle">✷</span></div>
+      </div>
+      <svg class="wave-divider wave-lavender" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c210-34 310 45 515 11s324-50 470-2 273 34 455-12v53H0z"/></svg>
+    </section>
+
+    <section class="section section-space skills-section" id="skills" aria-labelledby="skills-title">
+      <span class="blob blob-lavender" aria-hidden="true"></span><div class="shell">
+        <header class="section-heading reveal"><p class="section-label"><span>02</span> / MY TOOLBOX</p><h2 id="skills-title">Tools that help<br><span class="underline-squiggle underline-mint">connect the dots.</span></h2><p class="section-intro">A growing toolkit, with honest self-assessments. Click or focus a ring to see its current learning level.</p></header>
+        <div class="skills-layout">
+          <div class="skill-board reveal">
+            <!-- EDIT: Adjust each data-level to match your current confidence; these are illustrative self-assessments. -->
+            <button class="skill-chip" type="button" data-skill="Python" data-level="68" style="--skill-color:#4f8cff"><span class="progress-ring"><i>Py</i></span><span>Python</span></button>
+            <button class="skill-chip" type="button" data-skill="SQL" data-level="60" style="--skill-color:#a78bfa"><span class="progress-ring"><i>SQL</i></span><span>SQL</span></button>
+            <button class="skill-chip" type="button" data-skill="Pandas" data-level="66" style="--skill-color:#ff8a7a"><span class="progress-ring"><i>Pd</i></span><span>Pandas</span></button>
+            <button class="skill-chip" type="button" data-skill="NumPy" data-level="54" style="--skill-color:#3ddbb0"><span class="progress-ring"><i>Nu</i></span><span>NumPy</span></button>
+            <button class="skill-chip" type="button" data-skill="Matplotlib" data-level="52" style="--skill-color:#a78bfa"><span class="progress-ring"><i>Mt</i></span><span>Matplotlib</span></button>
+            <button class="skill-chip" type="button" data-skill="Seaborn" data-level="48" style="--skill-color:#4f8cff"><span class="progress-ring"><i>Sb</i></span><span>Seaborn</span></button>
+            <button class="skill-chip" type="button" data-skill="Power BI" data-level="63" style="--skill-color:#ffd166"><span class="progress-ring"><i>BI</i></span><span>Power BI</span></button>
+            <button class="skill-chip" type="button" data-skill="Tableau" data-level="44" style="--skill-color:#3ddbb0"><span class="progress-ring"><i>Tb</i></span><span>Tableau</span></button>
+            <button class="skill-chip" type="button" data-skill="Excel" data-level="72" style="--skill-color:#3ddbb0"><span class="progress-ring"><i>Xl</i></span><span>Excel</span></button>
+            <button class="skill-chip" type="button" data-skill="Git / GitHub" data-level="58" style="--skill-color:#ff8a7a"><span class="progress-ring"><i>Git</i></span><span>Git / GitHub</span></button>
+            <button class="skill-chip" type="button" data-skill="Jupyter" data-level="61" style="--skill-color:#ffd166"><span class="progress-ring"><i>Jp</i></span><span>Jupyter</span></button>
+            <button class="skill-chip" type="button" data-skill="Streamlit" data-level="48" style="--skill-color:#ff8a7a"><span class="progress-ring"><i>St</i></span><span>Streamlit</span></button>
+            <button class="skill-chip" type="button" data-skill="Flask" data-level="43" style="--skill-color:#a78bfa"><span class="progress-ring"><i>Fl</i></span><span>Flask</span></button>
+            <button class="skill-chip" type="button" data-skill="Web scraping" data-level="46" style="--skill-color:#4f8cff"><span class="progress-ring"><i>Web</i></span><span>Web scraping</span></button>
+            <p class="skill-readout" id="skill-readout" aria-live="polite">Python · learning level 68% <span>— growing one project at a time</span></p>
+          </div>
+          <div class="radar-card reveal"><div class="card-eyebrow"><span class="mini-sticker">DATA SNAPSHOT</span><span>01 — 06</span></div><h3>My learning map</h3><p>Illustrative ratings, not a formal test.</p><div class="radar-wrap"><canvas id="skills-radar" role="img" aria-label="Radar chart showing illustrative self-assessed skills"></canvas></div><!-- EDIT: Adjust chart ratings in js/script.js to reflect your current confidence. --><div class="radar-foot"><span><i></i> Current learning map</span><span>Always in progress ✿</span></div></div>
+          <div class="skills-scene-slot" id="skills-scene-slot" aria-label="The data-lab laptop, now in compact mode"></div>
+        </div>
+      </div>
+      <svg class="wave-divider wave-yellow" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c184 58 362-9 547 12s302 47 476 8 276-21 417 8v32H0z"/></svg>
+    </section>
+
+    <section class="section section-space projects-section" id="projects" aria-labelledby="projects-title">
+      <span class="blob blob-peach" aria-hidden="true"></span><div class="shell">
+        <header class="section-heading reveal"><p class="section-label"><span>03</span> / LITTLE EXPERIMENTS</p><h2 id="projects-title">Practice projects.<br><span class="underline-squiggle underline-coral">Curious questions.</span></h2><p class="section-intro">Case-study templates with sample outcomes. Keep only the work you’ve completed and replace demo findings with results from your own analysis.</p></header>
+        <div class="project-filters reveal" role="group" aria-label="Filter projects"><button class="filter-button is-active" data-filter="all" aria-pressed="true" type="button">All <span>05</span></button><button class="filter-button" data-filter="python" aria-pressed="false" type="button">Python</button><button class="filter-button" data-filter="sql" aria-pressed="false" type="button">SQL</button><button class="filter-button" data-filter="bi" aria-pressed="false" type="button">BI</button></div>
+        <div class="project-grid" id="project-grid">
+          <!-- EDIT: Replace the demo project stories, metrics, tags and links with your own verified work. -->
+          <article class="project-card reveal" data-category="bi sql">
+            <div class="project-art art-blue"><svg viewBox="0 0 400 190" role="img" aria-label="Illustration of a sales dashboard"><rect x="40" y="22" width="320" height="145" rx="20" fill="#fff"/><rect x="61" y="43" width="95" height="11" rx="5" fill="#dbeafe"/><rect x="61" y="68" width="75" height="74" rx="10" fill="#eef5ff"/><path d="M76 124V105h11v19zm20 0V91h11v33zm20 0V78h11v46z" fill="#4f8cff"/><rect x="168" y="68" width="169" height="74" rx="10" fill="#f3f7ff"/><path d="M184 121l29-21 27 9 29-29 26 9 27-23" fill="none" stroke="#3ddbb0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="322" cy="66" r="8" fill="#ff8a7a"/></svg><span class="art-label">01 / dashboard</span></div>
+            <div class="project-card-body"><div class="tag-row"><span>POWER BI</span><span>EXCEL</span><span>SQL</span></div><h3>Retail revenue<br>watchtower</h3><p><b>Question</b> — Which regions and categories drive monthly revenue?</p><p class="insight"><b>Sample finding</b> · 3 categories made up 62% of sales in a 50,000-row practice dataset.</p><div class="card-links"><a href="https://github.com/arya004-da" target="_blank" rel="noopener noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a><a href="#sales-demo">Chart demo <i data-lucide="chart-no-axes-column-increasing"></i></a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="python">
+            <div class="project-art art-lavender"><svg viewBox="0 0 400 190" role="img" aria-label="Illustration of an exploratory data analysis chart"><rect x="48" y="24" width="304" height="140" rx="22" fill="#fff"/><path d="M80 137V60m0 77h244" stroke="#d7d4ee" stroke-width="4" stroke-linecap="round"/><path d="M104 120c25-57 43 23 68-34s43 38 68-13 47 13 74-35" fill="none" stroke="#a78bfa" stroke-width="7" stroke-linecap="round"/><circle cx="172" cy="86" r="9" fill="#ff8a7a"/><circle cx="240" cy="73" r="9" fill="#3ddbb0"/><circle cx="314" cy="55" r="9" fill="#ffd166"/></svg><span class="art-label">02 / EDA</span></div>
+            <div class="project-card-body"><div class="tag-row"><span>PYTHON</span><span>PANDAS</span><span>SEABORN</span></div><h3>Customer churn<br>field notes</h3><p><b>Question</b> — Which customer groups show patterns worth investigating?</p><p class="insight"><b>Sample finding</b> · A hypothetical 8,000-customer dataset shows a 14-point gap between contract groups.</p><div class="card-links"><a href="https://github.com/arya004-da" target="_blank" rel="noopener noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a><a href="#skills">EDA tools <i data-lucide="sparkles"></i></a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="python">
+            <div class="project-art art-mint"><svg viewBox="0 0 400 190" role="img" aria-label="Illustration of a web data collection flow"><circle cx="113" cy="96" r="43" fill="#fff"/><circle cx="113" cy="96" r="26" fill="#e6fbf5"/><path d="M113 78v20l16 10" fill="none" stroke="#3ddbb0" stroke-width="7" stroke-linecap="round"/><path d="M176 96h81" stroke="#8ba8cf" stroke-width="6" stroke-dasharray="7 12" stroke-linecap="round"/><path d="M248 82l20 14-20 14" fill="none" stroke="#8ba8cf" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><rect x="279" y="48" width="67" height="92" rx="14" fill="#fff"/><rect x="292" y="62" width="41" height="7" rx="4" fill="#bcefe1"/><rect x="292" y="79" width="41" height="7" rx="4" fill="#bcefe1"/><rect x="292" y="96" width="29" height="7" rx="4" fill="#bcefe1"/><circle cx="330" cy="126" r="8" fill="#ff8a7a"/></svg><span class="art-label">03 / automation</span></div>
+            <div class="project-card-body"><div class="tag-row"><span>PYTHON</span><span>REQUESTS</span><span>BS4</span></div><h3>Public-data<br>collector</h3><p><b>Question</b> — Can permitted public information be collected more consistently?</p><p class="insight"><b>Sample finding</b> · Prototype target: validate 500 records in about 2 minutes; measure your real run.</p><div class="card-links"><a href="https://github.com/arya004-da" target="_blank" rel="noopener noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a><a href="#contact">Ask about it <i data-lucide="message-circle"></i></a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="python bi">
+            <div class="project-art art-yellow"><svg viewBox="0 0 400 190" role="img" aria-label="Illustration of an interactive KPI app"><rect x="54" y="27" width="292" height="137" rx="22" fill="#fff"/><rect x="74" y="47" width="88" height="14" rx="7" fill="#fff0bd"/><rect x="74" y="78" width="77" height="65" rx="11" fill="#fff9e8"/><path d="M88 128l14-17 13 8 20-25" fill="none" stroke="#ff8a7a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="174" y="78" width="69" height="65" rx="11" fill="#e9fbf6"/><path d="M188 124v-18h11v18zm19 0V93h11v31z" fill="#3ddbb0"/><rect x="256" y="78" width="69" height="65" rx="11" fill="#f1edff"/><circle cx="291" cy="110" r="19" fill="none" stroke="#a78bfa" stroke-width="10"/><path d="M291 91a19 19 0 0119 19" fill="none" stroke="#ffd166" stroke-width="10"/></svg><span class="art-label">04 / Streamlit</span></div>
+            <div class="project-card-body"><div class="tag-row"><span>STREAMLIT</span><span>PANDAS</span><span>PYTHON</span></div><h3>KPI explorer<br>mini-app</h3><p><b>Question</b> — How can a non-technical user explore business measures?</p><p class="insight"><b>Sample finding</b> · Example dashboard compares 12 monthly KPIs across region and product.</p><div class="card-links"><a href="https://github.com/arya004-da" target="_blank" rel="noopener noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a><a href="#contact">Ask about it <i data-lucide="message-circle"></i></a></div></div>
+          </article>
+          <article class="project-card reveal" data-category="sql">
+            <div class="project-art art-coral"><svg viewBox="0 0 400 190" role="img" aria-label="Illustration of a relational database query"><ellipse cx="131" cy="54" rx="51" ry="20" fill="#ffd0c9"/><path d="M80 54v77c0 12 23 21 51 21s51-9 51-21V54" fill="#fff"/><path d="M80 54v77c0 12 23 21 51 21s51-9 51-21V54" fill="none" stroke="#ff8a7a" stroke-width="5"/><ellipse cx="131" cy="79" rx="51" ry="20" fill="none" stroke="#ff8a7a" stroke-width="4"/><ellipse cx="131" cy="105" rx="51" ry="20" fill="none" stroke="#ff8a7a" stroke-width="4"/><rect x="222" y="53" width="116" height="90" rx="15" fill="#fff"/><path d="M239 78h38m-38 20h70m-70 20h53" stroke="#a78bfa" stroke-width="7" stroke-linecap="round"/><circle cx="316" cy="78" r="8" fill="#3ddbb0"/></svg><span class="art-label">05 / SQL</span></div>
+            <div class="project-card-body"><div class="tag-row"><span>SQL</span><span>MYSQL</span><span>JOINS</span></div><h3>Orders &amp; customer<br>querybook</h3><p><b>Question</b> — Which customers and months contribute most to order value?</p><p class="insight"><b>Sample finding</b> · Example query ranks the top 10 customers and calculates month-over-month change.</p><div class="card-links"><a href="https://github.com/arya004-da" target="_blank" rel="noopener noreferrer">GitHub <i data-lucide="arrow-up-right"></i></a><a href="#contact">Ask about it <i data-lucide="message-circle"></i></a></div></div>
+          </article>
+        </div>
+        <div class="sales-demo reveal" id="sales-demo"><div class="sales-copy"><span class="mini-sticker sticker-blue">A TINY DATA STORY</span><h3>One chart, six little months.</h3><p>Illustrative revenue values only—switch views and hover a point. Replace with your own analysis.</p><div class="chart-controls" role="group" aria-label="Choose chart style"><button class="chart-type is-active" data-chart-type="bar" aria-pressed="true" type="button">Bars</button><button class="chart-type" data-chart-type="line" aria-pressed="false" type="button">Line</button></div></div><div class="sales-chart-wrap"><canvas id="sales-chart" role="img" aria-label="Illustrative monthly revenue chart"></canvas></div></div>
+      </div>
+      <svg class="wave-divider wave-mint" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42c190 41 319-43 501-8s319 51 497 14 287-23 442 3v39H0z"/></svg>
+    </section>
+
+    <section class="stats-strip" aria-label="Portfolio sample statistics">
+      <!-- EDIT: Replace the illustrative totals with accurate numbers from your real work. -->
+      <div class="shell stats-grid"><div class="stat-item"><span class="stat-icon stat-blue"><i data-lucide="folder-kanban"></i></span><strong data-counter="5">0</strong><span>project studies</span></div><div class="stat-item"><span class="stat-icon stat-mint"><i data-lucide="database"></i></span><strong data-counter="12">0</strong><span>datasets explored</span></div><div class="stat-item"><span class="stat-icon stat-coral"><i data-lucide="award"></i></span><strong data-counter="3">0</strong><span>certifications*</span></div><div class="stat-note">*Sample placeholder count · update to your verified total</div></div>
+    </section>
+
+    <section class="section section-space journey-section" id="journey" aria-labelledby="journey-title">
+      <span class="blob blob-yellow" aria-hidden="true"></span><div class="shell">
+        <header class="section-heading reveal"><p class="section-label"><span>04</span> / THE LEARNING LOG</p><h2 id="journey-title">The path is part<br><span class="underline-squiggle underline-lavender">of the project.</span></h2></header>
+        <div class="journey-timeline" id="journey-timeline"><div class="timeline-rail" aria-hidden="true"><span id="timeline-progress"></span></div>
+          <!-- EDIT: Confirm degree, institution, and dates before publishing. -->
+          <article class="journey-item reveal"><span class="timeline-dot dot-blue"></span><span class="timeline-date">AUG 2022 — APR 2025</span><h3>Bachelor of Commerce</h3><p>Manonmaniam Sundaranar University · A foundation in business and commerce.</p><div class="timeline-tags"><span>Business context</span><span>Commerce</span></div></article>
+          <!-- EDIT: Confirm course name, provider, location, and completion status. -->
+          <article class="journey-item reveal"><span class="timeline-dot dot-mint"></span><span class="timeline-date">TECHNICAL TRAINING</span><h3>Data Analyst Course</h3><p>Trinity Technologies, Thiruvananthapuram · Python, SQL, Excel, and Power BI.</p><div class="timeline-tags"><span>Python</span><span>SQL</span><span>Power BI</span></div></article>
+          <!-- EDIT: Replace with earned certificates, issuer names, and dates. -->
+          <article class="journey-item reveal"><span class="timeline-dot dot-coral"></span><span class="timeline-date">CERTIFICATIONS</span><h3>Add verified certificates</h3><p>No certification is claimed here yet. Add only credentials you have earned.</p><div class="timeline-tags"><span>Credential</span><span>Issuer</span><span>Date</span></div></article>
+        </div>
+      </div>
+      <svg class="wave-divider wave-blue" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45c154-42 316 19 486 15s330-51 504-19 290 49 450 6v43H0z"/></svg>
+    </section>
+
+    <section class="section section-space contact-section" id="contact" aria-labelledby="contact-title">
+      <span class="blob blob-blue-soft" aria-hidden="true"></span><div class="shell">
+        <header class="section-heading reveal"><p class="section-label"><span>05</span> / SAY HELLO</p><h2 id="contact-title">Let’s make data<br><span class="underline-squiggle underline-coral">more useful.</span></h2><p class="section-intro">Open to entry-level roles, internships, and thoughtful conversations about data.</p></header>
+        <div class="contact-grid">
+          <div class="sql-card reveal"><div class="sql-top"><span><i></i><i></i><i></i></span><span>contact_query.sql</span><span>SQL</span></div><pre><code><span>SELECT</span> email, linkedin, github
+<span>FROM</span> me
+<span>WHERE</span> hiring = <b>TRUE</b>;</code></pre><button class="button button-primary" id="run-query" type="button"><i data-lucide="play"></i> Run query</button><span class="query-status" id="query-status" role="status" aria-live="polite">Ready to execute · 0 rows</span><div class="query-results" id="query-results" hidden><table><caption>Query results: contact channels</caption><thead><tr><th scope="col">Field</th><th scope="col">Value</th></tr></thead><tbody id="query-rows"></tbody></table></div><div class="contact-socials"><a href="mailto:aryavikiraman30420@gmail.com"><i data-lucide="mail"></i> Email</a><a href="https://www.linkedin.com/in/arya-vikiraman-372612a8" target="_blank" rel="noopener noreferrer"><i data-lucide="linkedin"></i> LinkedIn</a><a href="https://github.com/arya004-da" target="_blank" rel="noopener noreferrer"><i data-lucide="github"></i> GitHub</a><!-- EDIT: Replace the Kaggle homepage with your public profile URL. --><a href="https://www.kaggle.com/" target="_blank" rel="noopener noreferrer"><i data-lucide="bar-chart-3"></i> Kaggle</a></div></div>
+          <form class="contact-form reveal" id="contact-form"><span class="mini-sticker sticker-yellow">YOUR NOTE GOES HERE</span><h3>Or write me a note</h3><p>This form prepares an email draft; it does not transmit or store form data.</p><div class="form-field"><input id="contact-name" name="name" type="text" placeholder=" " autocomplete="name" required><label for="contact-name">Your name</label></div><div class="form-field"><input id="contact-email" name="email" type="email" placeholder=" " autocomplete="email" required><label for="contact-email">Your email</label></div><div class="form-field"><textarea id="contact-message" name="message" rows="4" placeholder=" " required></textarea><label for="contact-message">Your message</label></div><div class="form-bottom"><button class="button button-primary magnetic" type="submit">Prepare email <i data-lucide="send"></i></button><span class="form-feedback" id="form-feedback" role="status" aria-live="polite"></span></div></form>
+        </div>
+        <div class="contact-illustration reveal"><div class="contact-scene-wrap" id="contact-scene-wrap"><canvas id="contact-model" aria-label="A gently floating 3D envelope" role="img"></canvas><div class="contact-model-fallback" id="contact-model-fallback" aria-hidden="true"><span>✉</span></div></div><p>Good conversations start with a hello.</p><span class="contact-star">✳</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><svg viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 33c180 45 350-29 530-4s311 48 493 9 278-28 417 1v51H0z"/></svg><div class="shell footer-inner"><a class="brand" href="#home"><span class="brand-mark">a.</span><span>arya<span class="brand-period">p</span>v</span></a><span>© <span id="current-year"></span> · Built with curiosity (and a little color).</span><a class="back-top" href="#home">Back to top <i data-lucide="arrow-up"></i></a></div></footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js?v=dark-1" defer></script>
+  <script type="module" src="js/scene3d.js?v=5"></script>
+</body>
+</html>

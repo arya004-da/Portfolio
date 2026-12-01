@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-label="Sales Analytics Dashboard preview">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060911"/>
+      <stop offset="100%" stop-color="#0c1426"/>
+    </linearGradient>
+    <linearGradient id="lineArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" fill="url(#bg2)"/>
+  <rect x="24" y="20" width="752" height="440" rx="14" fill="#0b1120" stroke="#3b82f6" stroke-opacity="0.3" stroke-width="1.5"/>
+  <circle cx="48" cy="42" r="5" fill="#334155"/>
+  <circle cx="66" cy="42" r="5" fill="#334155"/>
+  <circle cx="84" cy="42" r="5" fill="#60a5fa"/>
+  <text x="108" y="47" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Retail &amp; Coffee Sales Intelligence — Power BI &amp; DAX</text>
+  <rect x="646" y="31" width="110" height="22" rx="11" fill="#3b82f6" fill-opacity="0.16" stroke="#60a5fa" stroke-opacity="0.4"/>
+  <text x="701" y="46" text-anchor="middle" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="11" font-weight="600">LIVE KPI VIEW</text>
+
+  <rect x="44" y="72" width="466" height="226" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="64" y="98" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">MONTHLY REVENUE TREND</text>
+  <text x="64" y="124" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">$482,910</text>
+  <text x="175" y="124" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">+16.4% YoY</text>
+
+  <path d="M 66 254 L 120 232 L 174 238 L 228 202 L 282 212 L 336 176 L 390 184 L 444 148 L 490 138 L 490 272 L 66 272 Z" fill="url(#lineArea)"/>
+  <path d="M 66 254 L 120 232 L 174 238 L 228 202 L 282 212 L 336 176 L 390 184 L 444 148 L 490 138" fill="none" stroke="#60a5fa" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="228" cy="202" r="4" fill="#60a5fa"/>
+  <circle cx="336" cy="176" r="4" fill="#60a5fa"/>
+  <circle cx="444" cy="148" r="4" fill="#60a5fa"/>
+  <circle cx="490" cy="138" r="5" fill="#93c5fd" stroke="#060911" stroke-width="2"/>
+
+  <rect x="528" y="72" width="228" height="104" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="548" y="98" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">AVG ORDER VALUE</text>
+  <text x="548" y="132" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">$42.80</text>
+  <text x="548" y="156" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12">DAX Measure · +6.2%</text>
+
+  <rect x="528" y="194" width="228" height="104" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="548" y="220" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">PROFIT MARGIN</text>
+  <text x="548" y="254" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="28" font-weight="700">28.5%</text>
+  <text x="548" y="278" fill="#60a5fa" font-family="Segoe UI, sans-serif" font-size="12">Budget vs Actual: +3.1%</text>
+
+  <rect x="44" y="316" width="712" height="120" rx="10" fill="#10182b" stroke="#60a5fa" stroke-opacity="0.22"/>
+  <text x="64" y="344" fill="#e2e8f0" font-family="Segoe UI, sans-serif" font-size="13" font-weight="600">Top Product Categories &amp; Regional Share</text>
+
+  <text x="64" y="376" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">South Region</text>
+  <rect x="170" y="365" width="320" height="12" rx="6" fill="#1e293b"/>
+  <rect x="170" y="365" width="256" height="12" rx="6" fill="#3b82f6"/>
+  <text x="504" y="376" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">80%</text>
+
+  <text x="64" y="408" fill="#cbd5e1" font-family="Segoe UI, sans-serif" font-size="12">West Region</text>
+  <rect x="170" y="397" width="320" height="12" rx="6" fill="#1e293b"/>
+  <rect x="170" y="397" width="208" height="12" rx="6" fill="#60a5fa"/>
+  <text x="504" y="408" fill="#93c5fd" font-family="Segoe UI, sans-serif" font-size="12" font-weight="600">65%</text>
+
+  <rect x="572" y="352" width="160" height="66" rx="8" fill="#0b1324" stroke="#60a5fa" stroke-opacity="0.2"/>
+  <text x="590" y="376" fill="#94a3b8" font-family="Segoe UI, sans-serif" font-size="11">TOTAL ORDERS</text>
+  <text x="590" y="402" fill="#f1f5f9" font-family="Segoe UI, sans-serif" font-size="20" font-weight="700">11,284</text>
+</svg>
